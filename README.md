@@ -20,6 +20,7 @@ src/app/icon.png                Favicon
 src/app/robots.ts               robots.txt
 src/app/sitemap.ts              sitemap.xml (home, blog, every post)
 src/components/about.tsx        "About me" column (avatar, bio, socials)
+src/components/breadcrumbs.tsx  "Home / Blog" trail on blog pages
 src/components/intro.tsx        "I'm looking for my next role in …"
 src/components/hire-button.tsx  "Let's talk" button (links to LinkedIn) with hover sparkles
 src/content/posts/*.mdx         Posts
