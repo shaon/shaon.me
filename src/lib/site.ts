@@ -10,11 +10,8 @@ export const site = {
   // Where the "Let's talk" button goes.
   contact: linkedIn,
 
-  // TODO: [placeholder] Replace the focus areas; point each link at a post or page about it.
-  focusAreas: [
-    { label: "[focus area one]", href: "/blog/designing-for-failure" },
-    { label: "[focus area two]", href: "/blog/idempotency-keys" },
-  ],
+  // The roles named in the intro, each highlighted.
+  focusAreas: ["ML infrastructure", "software engineering"],
 
   socials: [
     { label: "GitHub", href: "https://github.com/shaon" },

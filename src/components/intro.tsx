@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { site } from "@/lib/site";
 
 export function Intro({ className }: { className?: string }) {
@@ -6,13 +5,13 @@ export function Intro({ className }: { className?: string }) {
   return (
     <p className={className}>
       I’m looking for my next role in{" "}
-      <Link href={first.href}>
-        <strong>{first.label}</strong>
-      </Link>{" "}
+      <mark className="highlighter highlighter-amber">
+        <strong>{first}</strong>
+      </mark>{" "}
       or{" "}
-      <Link href={second.href}>
-        <strong>{second.label}</strong>
-      </Link>
+      <mark className="highlighter highlighter-sky">
+        <strong>{second}</strong>
+      </mark>
       . If you’re hiring:
     </p>
   );

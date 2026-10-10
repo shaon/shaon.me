@@ -15,7 +15,7 @@ src/app/layout.tsx              Fonts (Fraunces, Geist Mono), body, footer
 src/app/page.tsx                Home: intro, "Let's talk", Work, Personal
 src/app/blog/page.tsx           Blog index
 src/app/blog/[slug]/page.tsx    Post page
-src/app/globals.css             Tailwind + delba.dev prose overrides + sparkle keyframes
+src/app/globals.css             Tailwind + delba.dev prose overrides + sparkle keyframes + highlighter
 src/app/icon.png                Favicon
 src/app/robots.ts               robots.txt
 src/app/sitemap.ts              sitemap.xml (home, blog, every post)
@@ -37,7 +37,7 @@ public/images/avatar.svg        Avatar
 Every placeholder is marked with `TODO` and/or `[bracketed]` text:
 
 ```sh
-rg -n 'TODO|\[placeholder\]|\[Placeholder\]|\[focus area|example.com' src public
+rg -n 'TODO|\[placeholder\]|\[Placeholder\]|example.com' src public
 ```
 
 ## Adding a post
