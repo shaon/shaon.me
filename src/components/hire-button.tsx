@@ -104,7 +104,7 @@ export function HireButton() {
         ))}
       </span>
       <a
-        href={`mailto:${site.email}`}
+        href={site.contact}
         className="relative z-1 inline-flex items-center rounded-md bg-stone-800 px-4 py-2 text-base font-medium text-white no-underline hover:bg-stone-700"
       >
         Let&apos;s talk

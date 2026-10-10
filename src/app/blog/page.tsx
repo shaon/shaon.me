@@ -21,6 +21,7 @@ export default async function Blog() {
             {posts.map((post) => (
               <li key={post.slug}>
                 <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+                <p className="mt-1! text-stone-500">{post.description}</p>
               </li>
             ))}
           </ul>

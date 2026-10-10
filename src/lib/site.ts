@@ -1,12 +1,14 @@
 // Site-wide content. Every placeholder is marked with TODO.
 
+const linkedIn = "https://www.linkedin.com/in/mdshaonimran";
+
 export const site = {
   name: "Shaon Hossain",
   url: "https://shaon.me",
   description: "Shaon Hossain builds reliable software and large-scale distributed systems.",
 
-  // TODO: [placeholder] Replace the email address used by the "Let's talk" button.
-  email: "hello@shaon.me",
+  // Where the "Let's talk" button goes.
+  contact: linkedIn,
 
   // TODO: [placeholder] Replace the focus areas; point each link at a post or page about it.
   focusAreas: [
@@ -14,10 +16,9 @@ export const site = {
     { label: "[focus area two]", href: "/blog/idempotency-keys" },
   ],
 
-  // TODO: [placeholder] Replace profile URLs.
   socials: [
-    { label: "GitHub", href: "https://github.com/your-username" },
-    { label: "Twitter", href: "https://x.com/your-username" },
-    { label: "LinkedIn", href: "https://www.linkedin.com/in/your-username/" },
+    { label: "GitHub", href: "https://github.com/shaon" },
+    { label: "X", href: "https://x.com/mdshaonimran" },
+    { label: "LinkedIn", href: linkedIn },
   ],
 };

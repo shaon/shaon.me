@@ -21,11 +21,11 @@ src/app/robots.ts               robots.txt
 src/app/sitemap.ts              sitemap.xml (home, blog, every post)
 src/components/about.tsx        "About me" column (avatar, bio, socials)
 src/components/intro.tsx        "I'm looking for my next role in …"
-src/components/hire-button.tsx  "Let's talk" mailto button with hover sparkles
+src/components/hire-button.tsx  "Let's talk" button (links to LinkedIn) with hover sparkles
 src/content/posts/*.mdx         Posts
 src/content/posts/index.ts      Published post slugs
 src/lib/posts.ts                Loads post modules and metadata, newest first
-src/lib/site.ts                 Email, focus areas, social links
+src/lib/site.ts                 Contact link, focus areas, social links
 src/mdx-components.tsx          Global MDX components (required by @next/mdx)
 src/proxy.ts                    404s unknown /blog/<slug> requests
 public/images/avatar.svg        Avatar
@@ -36,7 +36,7 @@ public/images/avatar.svg        Avatar
 Every placeholder is marked with `TODO` and/or `[bracketed]` text:
 
 ```sh
-rg -n 'TODO|\[placeholder\]|\[Placeholder\]|\[focus area|\[Project|your-username|hello@shaon.me|example.com' src public
+rg -n 'TODO|\[placeholder\]|\[Placeholder\]|\[focus area|example.com' src public
 ```
 
 ## Adding a post

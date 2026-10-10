@@ -7,32 +7,43 @@ export default function Home() {
     <div className="grid grid-cols-1 gap-12 md:grid-cols-[2fr_1fr]">
       <div className="prose prose-stone grid content-start gap-12">
         <section>
-          <h1 className="font-medium">Portfolio</h1>
+          <h1 className="font-medium">Hey, I’m Shaon</h1>
           <Intro className="text-lg text-stone-500" />
           <HireButton />
 
           <h2 id="work">
             <a href="#work">Work</a>
           </h2>
-          {/* TODO: [placeholder] Replace with real projects. Keep the "Name: description." format. */}
           <ul>
             <li>
               <strong>
-                <a href="https://example.com">[Project One]</a>:
+                <a href="https://www.redhat.com">Red Hat</a>:
               </strong>{" "}
-              [Placeholder] One-line description of what you built and the impact it had.
+              Software Engineer on Quay, the open-source container registry.
             </li>
             <li>
               <strong>
-                <a href="https://example.com">[Project Two]</a>:
+                <a href="https://aws.amazon.com/ecr/">Amazon</a>:
               </strong>{" "}
-              [Placeholder] Designed and operated a distributed service handling [N] requests per second.
+              Software Development Engineer on Amazon Elastic Container Registry (ECR).
             </li>
             <li>
               <strong>
-                [Project Three] <span className="text-stone-400">(Internal)</span>:
+                <a href="https://azure.microsoft.com/products/key-vault/">Microsoft</a>:
               </strong>{" "}
-              [Placeholder] A project without a public link — leave the name unlinked.
+              Software Engineer on Azure Key Vault.
+            </li>
+            <li>
+              <strong>
+                <a href="https://www.smartsheet.com">Smartsheet</a>:
+              </strong>{" "}
+              Software Development Engineer on search.
+            </li>
+            <li>
+              <strong>
+                <a href="https://www.hpe.com">Hewlett Packard Enterprise</a>:
+              </strong>{" "}
+              Software Engineer on Eucalyptus, the open-source AWS-compatible private cloud.
             </li>
           </ul>
 
