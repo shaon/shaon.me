@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# shaon.me
 
-## Getting Started
+Personal site. Next.js 16 (App Router, Cache Components), Tailwind CSS v4 + `@tailwindcss/typography`, MDX posts. Design replicates [delba.dev](https://delba.dev) using the same Tailwind classes and prose overrides.
 
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```sh
+pnpm install
+pnpm dev     # http://localhost:3000
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Layout
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+src/app/layout.tsx              Fonts (Fraunces, Geist Mono), body, footer
+src/app/page.tsx                Home: intro, "Let's talk", Work, Personal
+src/app/blog/page.tsx           Blog index
+src/app/blog/[slug]/page.tsx    Post page
+src/app/globals.css             Tailwind + delba.dev prose overrides + sparkle keyframes
+src/components/about.tsx        "About me" column (avatar, bio, socials)
+src/components/intro.tsx        "I'm looking for my next role in …"
+src/components/hire-button.tsx  "Let's talk" mailto button with hover sparkles
+src/content/posts/*.mdx         Posts
+src/content/posts/index.ts      Published post slugs
+src/lib/site.ts                 Email, focus areas, social links
+src/proxy.ts                    404s unknown /blog/<slug> requests
+public/images/avatar.svg        Avatar
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Placeholders
 
-## Learn More
+Every placeholder is marked with `TODO` and/or `[bracketed]` text:
 
-To learn more about Next.js, take a look at the following resources:
+```sh
+rg -n 'TODO|\[placeholder\]|\[Placeholder\]|\[focus area|\[Project|your-username|hello@shaon.me|example.com' src public
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Adding a post
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+1. Create `src/content/posts/<slug>.mdx` starting with:
 
-## Deploy on Vercel
+   ```mdx
+   export const metadata = {
+     title: "Post title",
+     description: "One-line subtitle.",
+     date: "2026-10-10",
+   };
+   ```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+2. Add `<slug>` to `src/content/posts/index.ts`.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The blog index and sitemap pick it up from there.

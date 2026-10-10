@@ -1,0 +1,34 @@
+export const metadata = {
+  title: "Designing for failure",
+  description: "[Placeholder] Why every network call is a question, not a statement.",
+  date: "2026-09-28",
+};
+
+{/* TODO: [placeholder] Replace the body below with the real post. */}
+
+1. [Everything fails](#everything-fails)
+2. [Timeouts are a feature](#timeouts-are-a-feature)
+3. [Retries need budgets](#retries-need-budgets)
+
+## Everything fails
+
+[Placeholder] In a distributed system, partial failure is the normal state. A request can succeed, fail, or — most annoyingly — do neither and simply never answer.
+
+[Placeholder] The question isn’t _whether_ a dependency will fail, it’s what your system does when it does.
+
+## Timeouts are a feature
+
+[Placeholder] Every outbound call needs a deadline. Without one, a slow dependency quietly becomes your outage.
+
+```go
+ctx, cancel := context.WithTimeout(ctx, 300*time.Millisecond)
+defer cancel()
+
+resp, err := client.Do(req.WithContext(ctx))
+```
+
+## Retries need budgets
+
+[Placeholder] Retries without backoff and jitter turn a blip into a thundering herd.
+
+> [Placeholder] A retry is a bet that the next attempt will go better than the last one. Place it carefully.
