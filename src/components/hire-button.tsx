@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState, type CSSProperties } from "react";
+import { useEffect, useState, type CSSProperties } from "react";
 import { site } from "@/lib/site";
 
 // The single accent color.
@@ -41,14 +41,14 @@ export function HireButton() {
   const [hovering, setHovering] = useState(false);
   const [fading, setFading] = useState(false);
   const [sparkles, setSparkles] = useState<Sparkle[]>([]);
-  const timeout = useRef<ReturnType<typeof setTimeout>>(null);
 
   useEffect(() => {
     if (!hovering) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    let timeout: ReturnType<typeof setTimeout>;
     const tick = () => {
-      timeout.current = setTimeout(() => {
+      timeout = setTimeout(() => {
         const now = Date.now();
         setSparkles((current) => [...current.filter((s) => now - s.createdAt < 1500), createSparkle()]);
         tick();
@@ -56,9 +56,7 @@ export function HireButton() {
     };
     tick();
 
-    return () => {
-      if (timeout.current) clearTimeout(timeout.current);
-    };
+    return () => clearTimeout(timeout);
   }, [hovering]);
 
   useEffect(() => {

@@ -1,7 +1,7 @@
 import type { ComponentType } from "react";
 import { slugs } from "@/content/posts";
 
-export type PostMetadata = {
+type PostMetadata = {
   title: string;
   description: string;
   date: string; // YYYY-MM-DD
