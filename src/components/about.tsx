@@ -5,7 +5,7 @@ import { HireButton } from "@/components/hire-button";
 import { Intro } from "@/components/intro";
 import { site } from "@/lib/site";
 
-// The "About me" column. Posts also show the intro and "Let's talk" here, as on delba.dev.
+// The "About me" column, identical on every page. Blog pages also show the intro and "Let's talk" here.
 export function About({ showIntro = false }: { showIntro?: boolean }) {
   return (
     <div className="prose prose-stone [&_h2:first-child]:mt-0! [&_h2:first-child]:pt-0!">
@@ -21,8 +21,9 @@ export function About({ showIntro = false }: { showIntro?: boolean }) {
           className="float-left mt-0! mr-7 mb-2 w-[3lh] rounded-full"
         />
         <p>
-          Hey, I’m Shaon. I <code>build()</code> reliable software and large-scale distributed systems. When I’m not
-          working, I’m running — one patient mile at a time.
+          I currently work on Quay, the open-source container registry, at Red Hat, where I also build agentic SDLC
+          workflows with frontier AI models. Before that, AWS ECR and Azure Key Vault. When I’m not working, I’m
+          running — one patient mile at a time.
         </p>
         {showIntro && (
           <>

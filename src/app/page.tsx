@@ -8,6 +8,11 @@ export default function Home() {
       <div className="prose prose-stone grid content-start gap-12">
         <section>
           <h1 className="font-medium">Hey, I’m Shaon</h1>
+          <p className="text-lg">
+            I build reliable software and large-scale distributed systems. For 14 years I’ve worked on the
+            infrastructure other engineers depend on — a private cloud, search, secrets management, and container
+            registries — and kept it running at scale.
+          </p>
           <Intro className="text-lg text-stone-500" />
           <HireButton />
 

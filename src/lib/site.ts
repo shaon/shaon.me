@@ -11,7 +11,7 @@ export const site = {
   contact: linkedIn,
 
   // The roles named in the intro, each highlighted.
-  focusAreas: ["ML infrastructure", "software engineering"],
+  focusAreas: ["software engineering", "ML infrastructure"],
 
   socials: [
     { label: "GitHub", href: "https://github.com/shaon" },
