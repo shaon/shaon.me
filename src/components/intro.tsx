@@ -4,7 +4,7 @@ export function Intro({ className }: { className?: string }) {
   const [first, second] = site.focusAreas;
   return (
     <p className={className}>
-      I’m always interested in talking about{" "}
+      I’m always happy to talk about{" "}
       <mark className="highlighter highlighter-amber">
         <strong>{first}</strong>
       </mark>
@@ -12,7 +12,7 @@ export function Intro({ className }: { className?: string }) {
       <mark className="highlighter highlighter-sky">
         <strong>{second}</strong>
       </mark>
-      , and the cool things you’re building:
+      , and the <mark className="highlighter highlighter-pink">cool things</mark> you’re building:
     </p>
   );
 }

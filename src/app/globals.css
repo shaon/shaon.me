@@ -101,8 +101,8 @@
   }
 }
 
-/* Hand-drawn marker strokes across the bottom half of the intro's focus areas. Each color has its own
-   tilt, overlapping passes of ink, and ragged ends, so the two never look alike. */
+/* Hand-drawn marker strokes across the bottom half of highlighted phrases in the intro. Each color has its
+   own tilt, overlapping passes of ink, and ragged ends, so no two look alike. */
 @utility highlighter {
   margin-inline: -0.2em;
   padding-inline: 0.3em;
@@ -119,4 +119,8 @@
 
 @utility highlighter-sky {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath fill='%2374d4ff' fill-opacity='.65' d='M1 6C30 7 60 7.5 95 9.5C99 11 99 15 97 18C70 17.5 40 16 6 15C2 13 0 9 1 6Z'/%3E%3Cpath fill='%2374d4ff' fill-opacity='.4' d='M10 9C40 10 70 11 92 12L90 15.5C60 14.5 35 13.5 12 13Z'/%3E%3Cpath fill='%2374d4ff' fill-opacity='.3' d='M88 10C93 10.5 98 12 100 14L98 19C94 18.5 90 18 87 17.5Z'/%3E%3C/svg%3E");
+}
+
+@utility highlighter-pink {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 20' preserveAspectRatio='none'%3E%3Cpath fill='%23fb64b6' fill-opacity='.55' d='M2 10C25 7 55 6.5 96 8C99 10 99 14 97 16C65 14.5 35 15 3 17.5C0 15 1 12 2 10Z'/%3E%3Cpath fill='%23fb64b6' fill-opacity='.3' d='M6 11.5C35 10 65 10 94 11L93 14.5C65 13 35 13.5 7 15Z'/%3E%3Cpath fill='%23fb64b6' fill-opacity='.25' d='M90 7.5C94 7 97 7.5 100 9L99 15C96 16 93 16 89 15.5Z'/%3E%3C/svg%3E");
 }
