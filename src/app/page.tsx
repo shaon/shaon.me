@@ -1,8 +1,12 @@
+import Link from "next/link";
 import { About } from "@/components/about";
 import { HireButton } from "@/components/hire-button";
 import { Intro } from "@/components/intro";
+import { getPosts } from "@/lib/posts";
 
-export default function Home() {
+export default async function Home() {
+  const posts = (await getPosts()).slice(0, 5);
+
   return (
     <div className="grid grid-cols-1 gap-12 md:grid-cols-[2fr_1fr]">
       <div className="prose prose-stone grid content-start gap-12">
@@ -52,18 +56,20 @@ export default function Home() {
             </li>
           </ul>
 
-          <h2 id="personal">
-            <a href="#personal">Personal</a>
+          <h2 id="writing">
+            <a href="#writing">Writing</a>
           </h2>
-          {/* TODO: [placeholder] Replace with side projects, or delete this section. */}
           <ul>
-            <li>
-              <strong>
-                <a href="https://example.com">[Side Project]</a>:
-              </strong>{" "}
-              [Placeholder] Short description of a personal project.
-            </li>
+            {posts.map((post) => (
+              <li key={post.slug}>
+                <Link href={`/blog/${post.slug}`}>{post.title}</Link>
+                <p className="mt-1! text-stone-500">{post.description}</p>
+              </li>
+            ))}
           </ul>
+          <p>
+            <Link href="/blog">All posts →</Link>
+          </p>
         </section>
       </div>
       <About />
