@@ -10,7 +10,7 @@ export const site = {
   // Where the "Let's talk" button goes.
   contact: linkedIn,
 
-  // The roles named in the intro, each highlighted.
+  // The topics named in the intro, each highlighted.
   focusAreas: ["software engineering", "ML infrastructure"],
 
   socials: [

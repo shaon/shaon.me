@@ -9,9 +9,9 @@ export default function Home() {
         <section>
           <h1 className="font-medium">Hey, I’m Shaon</h1>
           <p className="text-lg">
-            I build reliable software and large-scale distributed systems. For 14 years I’ve worked on the
-            infrastructure other engineers depend on — a private cloud, search, secrets management, and container
-            registries — and kept it running at scale.
+            I’ve spent over a decade building distributed systems. Search at Smartsheet, Azure Key Vault at
+            Microsoft, and two of the big container registries: AWS ECR and now Red Hat Quay, where I build software
+            with AI agents across the entire development cycle.
           </p>
           <Intro className="text-lg text-stone-500" />
           <HireButton />

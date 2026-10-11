@@ -21,9 +21,9 @@ export function About({ showIntro = false }: { showIntro?: boolean }) {
           className="float-left mt-0! mr-7 mb-2 w-[3lh] rounded-full"
         />
         <p>
-          I currently work on Quay, the open-source container registry, at Red Hat, where I also build agentic SDLC
-          workflows with frontier AI models. Before that, AWS ECR and Azure Key Vault. When I’m not working, I’m
-          running — one patient mile at a time.
+          I’m from Bangladesh and have lived in Seattle long enough to call it home. I’ve run two half marathons and
+          I’m training for a full one now. I write here about reliability, distributed systems, and running, which
+          have more in common than you’d think.
         </p>
         {showIntro && (
           <>
