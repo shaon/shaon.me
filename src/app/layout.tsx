@@ -29,7 +29,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <footer className="mt-auto flex justify-between gap-4 border-t border-stone-200 pt-6 text-sm text-stone-400">
           <p>Copyright 2026</p>
-          <p>A Shaon Hossain production</p>
+          <p>A {site.name} production</p>
         </footer>
       </body>
     </html>

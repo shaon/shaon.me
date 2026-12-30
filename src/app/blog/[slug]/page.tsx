@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { About } from "@/components/about";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { PageLayout } from "@/components/page-layout";
 import { slugs } from "@/content/posts";
 import { getPost } from "@/lib/posts";
 
@@ -25,16 +25,11 @@ export default async function BlogPost({ params }: PageProps<"/blog/[slug]">) {
   const { default: Content, metadata } = post;
 
   return (
-    <div className="grid grid-cols-1 gap-12 md:grid-cols-[2fr_1fr]">
-      <div className="prose prose-stone grid content-start gap-12">
-        <section>
-          <Breadcrumbs crumbs={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }]} />
-          <h1 className="font-medium">{metadata.title}</h1>
-          <p className="text-stone-500">{metadata.description}</p>
-          <Content />
-        </section>
-      </div>
-      <About showIntro />
-    </div>
+    <PageLayout showIntro>
+      <Breadcrumbs crumbs={[{ label: "Home", href: "/" }, { label: "Blog", href: "/blog" }]} />
+      <h1 className="font-medium">{metadata.title}</h1>
+      <p className="text-stone-500">{metadata.description}</p>
+      <Content />
+    </PageLayout>
   );
 }

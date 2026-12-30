@@ -7,11 +7,13 @@ import { site } from "@/lib/site";
 const SPARKLE_COLOR = "#FFC700";
 
 type Sparkle = {
-  id: string;
+  id: number;
   createdAt: number;
   size: number;
   style: CSSProperties;
 };
+
+let nextSparkleId = 0;
 
 function random(min: number, max: number) {
   return Math.floor(Math.random() * (max - min)) + min;
@@ -30,7 +32,7 @@ function createSparkle(): Sparkle {
     { top: along, left: offset, marginTop: half, marginLeft: half },
   ];
   return {
-    id: String(random(10000, 99999)),
+    id: nextSparkleId++,
     createdAt: Date.now(),
     size,
     style: edges[random(0, 4)],
@@ -68,17 +70,22 @@ export function HireButton() {
     return () => clearTimeout(id);
   }, [fading]);
 
+  const start = () => {
+    setHovering(true);
+    setFading(false);
+  };
+  const stop = () => {
+    setHovering(false);
+    setFading(true);
+  };
+
   return (
     <span
       className="not-prose relative inline-block"
-      onMouseEnter={() => {
-        setHovering(true);
-        setFading(false);
-      }}
-      onMouseLeave={() => {
-        setHovering(false);
-        setFading(true);
-      }}
+      onMouseEnter={start}
+      onMouseLeave={stop}
+      onFocus={start}
+      onBlur={stop}
     >
       <span className={`transition-opacity duration-500 ${fading ? "opacity-0" : "opacity-100"}`}>
         {sparkles.map((sparkle) => (
@@ -107,7 +114,7 @@ export function HireButton() {
         href={site.contact}
         className="relative z-1 inline-flex items-center rounded-md bg-stone-800 px-4 py-2 text-base font-medium text-white no-underline hover:bg-stone-700"
       >
-        Let&apos;s talk
+        Let’s talk
       </a>
     </span>
   );

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Fragment } from "react";
 import { HireButton } from "@/components/hire-button";
 import { Intro } from "@/components/intro";
+import { SectionHeading } from "@/components/section-heading";
 import { site } from "@/lib/site";
 
 // The "About me" column, identical on every page. Blog pages also show the intro and "Let's talk" here.
@@ -10,9 +11,7 @@ export function About({ showIntro = false }: { showIntro?: boolean }) {
   return (
     <div className="prose prose-stone [&_h2:first-child]:mt-0! [&_h2:first-child]:pt-0!">
       <section>
-        <h2 id="about-me">
-          <a href="#about-me">About me</a>
-        </h2>
+        <SectionHeading id="about-me">About me</SectionHeading>
         <Image
           src="/images/avatar.svg"
           alt="Shaon"

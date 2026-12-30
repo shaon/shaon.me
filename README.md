@@ -11,25 +11,28 @@ pnpm build
 ## Layout
 
 ```
-src/app/layout.tsx              Fonts (Fraunces, Geist Mono), body, footer
-src/app/page.tsx                Home: intro, "Let's talk", Work, Personal
-src/app/blog/page.tsx           Blog index
-src/app/blog/[slug]/page.tsx    Post page
-src/app/globals.css             Tailwind + delba.dev prose overrides + sparkle keyframes + highlighter
-src/app/icon.png                Favicon
-src/app/robots.ts               robots.txt
-src/app/sitemap.ts              sitemap.xml (home, blog, every post)
-src/components/about.tsx        "About me" column (avatar, bio, socials)
-src/components/breadcrumbs.tsx  "Home / Blog" trail on blog pages
-src/components/intro.tsx        "I'm looking for my next role in …"
-src/components/hire-button.tsx  "Let's talk" button (links to LinkedIn) with hover sparkles
-src/content/posts/*.mdx         Posts
-src/content/posts/index.ts      Published post slugs
-src/lib/posts.ts                Loads post modules and metadata, newest first
-src/lib/site.ts                 Contact link, focus areas, social links
-src/mdx-components.tsx          Global MDX components (required by @next/mdx)
-src/proxy.ts                    404s unknown /blog/<slug> requests
-public/images/avatar.svg        Avatar
+src/app/layout.tsx                  Fonts (Fraunces, Geist Mono), body, footer
+src/app/page.tsx                    Home: intro, "Let's talk", Work, Writing (five newest posts)
+src/app/blog/page.tsx               Blog index
+src/app/blog/[slug]/page.tsx        Post page
+src/app/globals.css                 Tailwind + delba.dev prose overrides + sparkle keyframes + highlighter
+src/app/icon.png                    Favicon
+src/app/robots.ts                   robots.txt
+src/app/sitemap.ts                  sitemap.xml (home, blog, every post)
+src/components/about.tsx            "About me" column (avatar, bio, socials)
+src/components/breadcrumbs.tsx      "Home / Blog" trail on blog pages
+src/components/hire-button.tsx      "Let's talk" button (links to LinkedIn) with hover sparkles
+src/components/intro.tsx            "I'm always happy to talk about …" with highlighted focus areas
+src/components/page-layout.tsx      Two-column page shell: content + "About me"
+src/components/post-list.tsx        Post titles and descriptions, linked
+src/components/section-heading.tsx  Self-linking h2
+src/content/posts/*.mdx             Posts
+src/content/posts/index.ts          Published post slugs
+src/lib/posts.ts                    Loads post modules and metadata, newest first
+src/lib/site.ts                     Name, URL, contact link, focus areas, social links
+src/mdx-components.tsx              Global MDX components (required by @next/mdx)
+src/proxy.ts                        404s unknown /blog/<slug> requests
+public/images/avatar.svg            Avatar
 ```
 
 ## Placeholders

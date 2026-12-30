@@ -12,16 +12,21 @@ type PostModule = {
   metadata: PostMetadata;
 };
 
-export async function getPost(slug: string): Promise<PostModule | null> {
-  if (!slugs.includes(slug)) return null;
+export type PostSummary = PostMetadata & { slug: string };
+
+function loadPost(slug: string): Promise<PostModule> {
   return import(`@/content/posts/${slug}.mdx`);
 }
 
+export async function getPost(slug: string): Promise<PostModule | null> {
+  return slugs.includes(slug) ? loadPost(slug) : null;
+}
+
 // Newest first.
-export async function getPosts(): Promise<(PostMetadata & { slug: string })[]> {
+export async function getPosts(): Promise<PostSummary[]> {
   const posts = await Promise.all(
     slugs.map(async (slug) => {
-      const { metadata } = (await getPost(slug))!;
+      const { metadata } = await loadPost(slug);
       return { slug, ...metadata };
     }),
   );

@@ -1,4 +1,4 @@
-// Site-wide content. Every placeholder is marked with TODO.
+// Site-wide content.
 
 const linkedIn = "https://www.linkedin.com/in/mdshaonimran";
 
@@ -10,8 +10,8 @@ export const site = {
   // Where the "Let's talk" button goes.
   contact: linkedIn,
 
-  // The topics named in the intro, each highlighted.
-  focusAreas: ["AI/ML infrastructure", "platform engineering"],
+  // The two topics named in the intro, each highlighted.
+  focusAreas: ["AI/ML infrastructure", "platform engineering"] as const,
 
   socials: [
     { label: "GitHub", href: "https://github.com/shaon" },
