@@ -34,6 +34,21 @@ const work = [
   },
 ];
 
+const projects = [
+  {
+    name: "Resume Builder",
+    href: "https://resumes.shaon.me",
+    description:
+      "Write a resume in simple forms, or let AI draft it from your old one, and download a polished PDF. The same Typst templates compile in the browser and on the server, so the live preview matches the PDF exactly.",
+  },
+  {
+    name: "Trail Buddy",
+    href: "https://trail-buddy.shaon.me",
+    description:
+      "A carpool board for Washington’s ski areas. Drivers and riders match by mountain and day, and the meeting spot stays hidden until both say yes.",
+  },
+];
+
 export default async function Home() {
   const posts = (await getPosts()).slice(0, 5);
 
@@ -56,6 +71,18 @@ export default async function Home() {
               <a href={job.href}>{job.company}</a>:
             </strong>{" "}
             {job.role}
+          </li>
+        ))}
+      </ul>
+
+      <SectionHeading id="projects">Projects</SectionHeading>
+      <ul>
+        {projects.map((project) => (
+          <li key={project.name}>
+            <strong>
+              <a href={project.href}>{project.name}</a>:
+            </strong>{" "}
+            {project.description}
           </li>
         ))}
       </ul>

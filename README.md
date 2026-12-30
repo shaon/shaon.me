@@ -12,7 +12,7 @@ pnpm build
 
 ```
 src/app/layout.tsx                  Fonts (Fraunces, Geist Mono), body, footer
-src/app/page.tsx                    Home: intro, "Let's talk", Work, Writing (five newest posts)
+src/app/page.tsx                    Home: intro, "Let's talk", Work, Projects, Writing (five newest posts)
 src/app/blog/page.tsx               Blog index
 src/app/blog/[slug]/page.tsx        Post page
 src/app/globals.css                 Tailwind + delba.dev prose overrides + sparkle keyframes + highlighter
